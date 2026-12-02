@@ -1,0 +1,8 @@
+# Task 1: Exploratory Data Analysis (EDA) on Superstore Retail Sales
+
+## Project Overview
+Data wrangling, missing-value profiling, and commercial distribution analysis on the Superstore Retail Sales dataset using **Python (Pandas, Matplotlib/Seaborn)**.
+
+## Files
+- `Task1_EDA_Superstore.ipynb` — Complete exploratory data analysis notebook
+- `superstore_sales.csv` — Retail sales dataset
